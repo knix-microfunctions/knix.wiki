@@ -33,6 +33,10 @@ This page lists the short-term and long-term goals as well as potential topics o
     2. Knative eventing? 
     3. Other?
 
+5. Support for CloudEvents
+    1. https://cloudevents.io/ 
+    2. https://github.com/cloudevents
+
 ## Additional topics of interest
 
 1. Serverless workflow specification: https://github.com/cncf/wg-serverless-workflow
@@ -40,3 +44,4 @@ This page lists the short-term and long-term goals as well as potential topics o
 3. Recovery manager
 4. Stateful workflows 
 5. Multiple entrypoints for workflows
+6. Improvements to Riak for backups/restore as well as restarts/maintenance/scaling
