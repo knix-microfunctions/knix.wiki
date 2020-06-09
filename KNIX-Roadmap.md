@@ -2,6 +2,7 @@
 This page lists the short-term and long-term goals as well as potential topics of interest that can be explored in relation to KNIX.
 
 ## Short-term goals
+The status of these goals are based on the 'develop' branch. The implementation will find its way to a release eventually.
 
 1. Allowing users to delete their accounts: [Issue #5](https://github.com/knix-microfunctions/knix/issues/5)
 2. Allowing users change account details: [Issue #6](https://github.com/knix-microfunctions/knix/issues/6)
