@@ -2,18 +2,14 @@
 This page lists the short-term and long-term goals as well as potential topics of interest that can be explored in relation to KNIX.
 
 ## Short-term goals
-The status of these goals are based on the 'develop' branch. The implementation will find its way to a release eventually.
 
-1. Allowing users to delete their accounts: [Issue #5](https://github.com/knix-microfunctions/knix/issues/5)
-2. Allowing users change account details: [Issue #6](https://github.com/knix-microfunctions/knix/issues/6)
-3. Improve datalayer read via local cache TTLs: [Issue #10](https://github.com/knix-microfunctions/knix/issues/10)
-4. GPU support in sandboxes: [Issue #11](https://github.com/knix-microfunctions/knix/issues/11)
-5. ASL extensions for KNIX-specific features: [Issue #19](https://github.com/knix-microfunctions/knix/issues/19)
-6. **[DONE]** Remove CORS requests for management actions in GUI: [Issue #23](https://github.com/knix-microfunctions/knix/issues/23)
-7. Delete old logs: [Issue #25](https://github.com/knix-microfunctions/knix/issues/25)
-8. Storage operations via management service: [Issue #28](https://github.com/knix-microfunctions/knix/issues/28)
-9. Triggers from storage: [Issue #31](https://github.com/knix-microfunctions/knix/issues/31)
-10. Triggers from Kafka
+- Improve datalayer read via local cache TTLs: [Issue #10](https://github.com/knix-microfunctions/knix/issues/10)
+- GPU support in sandboxes: [Issue #11](https://github.com/knix-microfunctions/knix/issues/11)
+- ASL extensions for KNIX-specific features: [Issue #19](https://github.com/knix-microfunctions/knix/issues/19)
+- Delete old logs: [Issue #25](https://github.com/knix-microfunctions/knix/issues/25)
+- Storage operations via management service: [Issue #28](https://github.com/knix-microfunctions/knix/issues/28)
+- Triggers from storage: [Issue #31](https://github.com/knix-microfunctions/knix/issues/31)
+- Triggers from Kafka
 
 ## Long-term goals
 
@@ -46,3 +42,10 @@ The status of these goals are based on the 'develop' branch. The implementation 
 4. Stateful workflows 
 5. Multiple entrypoints for workflows
 6. Improvements to Riak for backups/restore as well as restarts/maintenance/scaling
+
+## DONE
+The status is based on the 'develop' branch. The implementation will find its way to a release eventually.
+
+- Allowing users to delete their accounts: [Issue #5](https://github.com/knix-microfunctions/knix/issues/5)
+- Allowing users change account details: [Issue #6](https://github.com/knix-microfunctions/knix/issues/6)
+- Remove CORS requests for management actions in GUI: [Issue #23](https://github.com/knix-microfunctions/knix/issues/23)
