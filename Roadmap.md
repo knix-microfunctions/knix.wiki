@@ -5,7 +5,6 @@ This page lists the short-term and long-term goals as well as potential topics o
 
 - Improve datalayer read via local cache TTLs: [Issue #10](https://github.com/knix-microfunctions/knix/issues/10)
 - GPU support in sandboxes: [Issue #11](https://github.com/knix-microfunctions/knix/issues/11)
-- ASL extensions for KNIX-specific features: [Issue #19](https://github.com/knix-microfunctions/knix/issues/19)
 - Delete old logs: [Issue #25](https://github.com/knix-microfunctions/knix/issues/25)
 - Storage operations via management service: [Issue #28](https://github.com/knix-microfunctions/knix/issues/28)
 - Triggers from storage: [Issue #31](https://github.com/knix-microfunctions/knix/issues/31)
@@ -49,3 +48,4 @@ The status is based on the 'develop' branch. The implementation will find its wa
 - Allowing users to delete their accounts: [Issue #5](https://github.com/knix-microfunctions/knix/issues/5)
 - Allowing users change account details: [Issue #6](https://github.com/knix-microfunctions/knix/issues/6)
 - Remove CORS requests for management actions in GUI: [Issue #23](https://github.com/knix-microfunctions/knix/issues/23)
+- ASL extensions for KNIX-specific features: [Issue #19](https://github.com/knix-microfunctions/knix/issues/19)
