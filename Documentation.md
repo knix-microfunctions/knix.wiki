@@ -2,6 +2,8 @@
 
 This page is a collection point for the design documents of the KNIX MicroFunctions platform as well as the documentation for the SDK and CLI.
 
-* Design documents
-* [SDK](Documentation-SDK)
-* [CLI](Documentation-CLI)
+* Design ideas
+* Architecture
+* [SDK](https://github.com/knix-microfunctions/knix/blob/master/mfn_sdk/README.md)
+* [CLI](https://github.com/knix-microfunctions/knix/blob/master/mfn_cli/README.md)
+* KNIX workflow extensions
