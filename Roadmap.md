@@ -6,18 +6,18 @@ This page lists the short-term and long-term goals as well as potential topics o
 - Improve datalayer read via local cache TTLs: [Issue #10](https://github.com/knix-microfunctions/knix/issues/10)
 - GPU support in sandboxes: [Issue #11](https://github.com/knix-microfunctions/knix/issues/11)
 - Delete old logs: [Issue #25](https://github.com/knix-microfunctions/knix/issues/25)
-- Storage operations via management service: [Issue #28](https://github.com/knix-microfunctions/knix/issues/28)
 - Triggers from storage: [Issue #31](https://github.com/knix-microfunctions/knix/issues/31)
 - Triggers from Kafka
+- Triggers from AMQP
 
 ## Long-term goals
 
 1. Supporting additional languages
-    1. WebAssembly: potentially useful for all languages that compile into WebAssembly (e.g., Rust, GoLang, C/C++)
+    1. WebAssembly: potentially useful for all languages that compile into WebAssembly (e.g., Rust, C/C++)
     2. JavaScript
 
 2. External triggers
-    1. Message buses: AMQP, MQTT
+    1. Message buses: MQTT
     2. Timer events
 
 3. Role-based access control
@@ -29,7 +29,7 @@ This page lists the short-term and long-term goals as well as potential topics o
     2. Knative eventing? 
     3. Other?
 
-5. Support for CloudEvents
+5. Support for CloudEvents [Issue #68](https://github.com/knix-microfunctions/knix/issues/68)
     1. https://cloudevents.io/ 
     2. https://github.com/cloudevents
 
@@ -49,3 +49,4 @@ The status is based on the 'develop' branch. The implementation will find its wa
 - Allowing users change account details: [Issue #6](https://github.com/knix-microfunctions/knix/issues/6)
 - Remove CORS requests for management actions in GUI: [Issue #23](https://github.com/knix-microfunctions/knix/issues/23)
 - ASL extensions for KNIX-specific features: [Issue #19](https://github.com/knix-microfunctions/knix/issues/19)
+- Storage operations via management service: [Issue #28](https://github.com/knix-microfunctions/knix/issues/28)
