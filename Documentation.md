@@ -4,6 +4,6 @@ This page is a collection point for the design documents of the KNIX MicroFuncti
 
 * [Design](Design)
 * [Architecture](Architecture)
-* KNIX workflow extensions
+* [KNIX workflow extensions](KNIX-workflow-extensions)
 * [SDK](https://github.com/knix-microfunctions/knix/blob/master/mfn_sdk/README.md)
 * [CLI](https://github.com/knix-microfunctions/knix/blob/master/mfn_cli/README.md)
