@@ -44,11 +44,8 @@ The global data layer is provided by Riak. Riak provides a persistent storage th
 
 While the synchronization between the local data layer and the global data layer applies to key-value storage, work is going on providing the same principle for CRDTs.
 
-### 2.3 HttpFrontend
-In earlier versions, this component was responsible to be the entry point to all workflows besides providing access to the KV store via the DataLayerService (see the sandbox frontend and nginx component for current architecture). Currently, this component's only responsibility is to provide the GUI with access to the KV store via the DataLayerService. It will be most likely be removed in a future release (see #28).
-
 ## 3. ElasticSearch
-The logs of the components are collected in a standard ElasticSearch instance. The fluent-bit component at each sandbox instance sends the logs to ElasticSearch. These logs are then made available via the management service, and can be accessed by the GUI, the SDK and the CLI. In bare metal, the logs also are available from the DataLayerService and the HttpFrontend.
+The logs of the components are collected in a standard ElasticSearch instance. The fluent-bit component at each sandbox instance sends the logs to ElasticSearch. These logs are then made available via the management service, and can be accessed by the GUI, the SDK and the CLI. In bare metal, the logs also are available from the DataLayerService.
 
 ## 4. Management service
 The management service is an application workflow that is written just like any other KNIX workflow. It consists of functions that enables the users to sign up, login and manage functions as well as workflows. The management service runs under the user admin@knix and works mostly as a regular application and accesses its own storage to manage application data. However, it stores function code and workflow descriptions on the logged-in user's storage; and therefore, it is considered privileged to have this access.
