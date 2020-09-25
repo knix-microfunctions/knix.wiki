@@ -7,8 +7,10 @@ This page lists the short-term and long-term goals as well as potential topics o
 - GPU support in sandboxes: [Issue #11](https://github.com/knix-microfunctions/knix/issues/11)
 - Delete old logs: [Issue #25](https://github.com/knix-microfunctions/knix/issues/25)
 - Triggers from storage: [Issue #31](https://github.com/knix-microfunctions/knix/issues/31)
-- Triggers from Kafka
-- Triggers from AMQP
+- Triggers from Kafka, AMQP, MQTT: [Issue #82](https://github.com/knix-microfunctions/knix/issues/82)
+- CRDT access from GUI/SDK: [Issue #78](https://github.com/knix-microfunctions/knix/issues/78)
+- Triggers via timers
+- AWS Lambda context object compatibility: [Issue #80](https://github.com/knix-microfunctions/knix/issues/80)
 
 ## Long-term goals
 
@@ -16,20 +18,16 @@ This page lists the short-term and long-term goals as well as potential topics o
     1. WebAssembly: potentially useful for all languages that compile into WebAssembly (e.g., Rust, C/C++)
     2. JavaScript
 
-2. External triggers
-    1. Message buses: MQTT
-    2. Timer events
-
-3. Role-based access control
+2. Role-based access control
     1. Workflow execution: private/public workflows
     2. Storage objects: private/public data items
 
-4. Load redirection among sandbox instances
+3. Load redirection among sandbox instances
     1. Envoy? 
     2. Knative eventing? 
     3. Other?
 
-5. Support for CloudEvents [Issue #68](https://github.com/knix-microfunctions/knix/issues/68)
+4. Support for CloudEvents [Issue #68](https://github.com/knix-microfunctions/knix/issues/68)
     1. https://cloudevents.io/ 
     2. https://github.com/cloudevents
 
@@ -50,3 +48,4 @@ The status is based on the 'develop' branch. The implementation will find its wa
 - Remove CORS requests for management actions in GUI: [Issue #23](https://github.com/knix-microfunctions/knix/issues/23)
 - ASL extensions for KNIX-specific features: [Issue #19](https://github.com/knix-microfunctions/knix/issues/19)
 - Storage operations via management service: [Issue #28](https://github.com/knix-microfunctions/knix/issues/28)
+- Access workflow-private KV storage via GUI: [Issue #77](https://github.com/knix-microfunctions/knix/issues/77)
