@@ -7,4 +7,4 @@ Welcome to the KNIX MicroFunctions wiki! This page serves as a collection point 
 
 * [Tutorials](Tutorials)
 
-* [Talks/Presentations](Presentations)
+* [Presentations](Presentations)
