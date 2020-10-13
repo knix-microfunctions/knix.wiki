@@ -8,9 +8,9 @@ This page lists the short-term and long-term goals as well as potential topics o
 - Delete old logs: [Issue #25](https://github.com/knix-microfunctions/knix/issues/25)
 - Triggers from storage: [Issue #31](https://github.com/knix-microfunctions/knix/issues/31)
 - Triggers from Kafka, AMQP, MQTT: [Issue #82](https://github.com/knix-microfunctions/knix/issues/82)
+- Triggers via timers: Handled also in [Issue #82](https://github.com/knix-microfunctions/knix/issues/82)
 - CRDT access from GUI/SDK: [Issue #78](https://github.com/knix-microfunctions/knix/issues/78)
-- Triggers via timers
-- AWS Lambda context object compatibility: [Issue #80](https://github.com/knix-microfunctions/knix/issues/80)
+
 
 ## Long-term goals
 
@@ -49,3 +49,4 @@ The status is based on the 'develop' branch. The implementation will find its wa
 - ASL extensions for KNIX-specific features: [Issue #19](https://github.com/knix-microfunctions/knix/issues/19)
 - Storage operations via management service: [Issue #28](https://github.com/knix-microfunctions/knix/issues/28)
 - Access workflow-private KV storage via GUI: [Issue #77](https://github.com/knix-microfunctions/knix/issues/77)
+- AWS Lambda context object compatibility: [Issue #80](https://github.com/knix-microfunctions/knix/issues/80)
