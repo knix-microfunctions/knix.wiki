@@ -4,7 +4,7 @@ This page lists the short-term and long-term goals as well as potential topics o
 ## Short-term goals
 
 - Improve datalayer read via local cache TTLs: [Issue #10](https://github.com/knix-microfunctions/knix/issues/10)
-- GPU support in sandboxes: [Issue #11](https://github.com/knix-microfunctions/knix/issues/11)
+- GPU support in sandboxes: [Issue #11](https://github.com/knix-microfunctions/knix/issues/11), [Issue #79](https://github.com/knix-microfunctions/knix/issues/79), [Issue #97](https://github.com/knix-microfunctions/knix/issues/97), [PR #87](https://github.com/knix-microfunctions/knix/pull/87)
 
 
 ## Long-term goals
