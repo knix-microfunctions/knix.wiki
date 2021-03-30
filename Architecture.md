@@ -25,7 +25,7 @@ Each function in an application has a dedicated function worker. In order to ens
 ### 1.4 Local queue service
 
 The local queue service is responsible for providing the local shortcuts among the functions. It follows a simple publisher-subscriber model using topic names representing the queues for each function worker inside the sandbox. Each function has its own dedicated topic that it subscribes to via its function worker. Other functions interacting with this function publish messages to this topic. The local queue service also provides the means for communication of control messages between the sandbox agent and the function workers (e.g., updating local functions, graceful shutdown)
-as well as the control messages sent to session function instances via their own dedicated topic.
+as well as the control messages sent to session function instances via their own dedicated topic. As of [#111](https://github.com/knix-microfunctions/knix/pull/111), the local queue service is implemented using Redis streams.
 
 ### 1.5 Fluent-bit
 
